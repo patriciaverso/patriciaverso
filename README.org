@@ -1,0 +1,45 @@
+#+title: README
+#+author: Patrícia Villela
+#+data: 120260616
+
+* Patrícia Villela
+
+**Staff Backend Engineer** | Distributed Systems & High-Impact Architecture
+
+I architect business-critical distributed systems where correctness,
+resilience, and speed of iteration must coexist. 16 years of shipping
+production systems at scale — most recently at Amazon and iFood.
+
+** What I Care About
+
+- **Owning the problem, not just the code** — I believe the best engineers
+  define the *what* and *why*, not just the *how*
+- **Architecture as a business lever** — systems that directly move revenue
+  and cost metrics, not just satisfy technical elegance
+- **Documentation as a deliverable** — if it's not documented, it doesn't exist
+- **Open-source as craft** — the discipline of building for users you'll never
+  meet makes you a better engineer
+
+** Currently
+
+🔬 Exploring contributions open-source products
+
+📝 Writing about architectural trade-offs in distributed systems
+(see `engineering-journal` below)
+
+** Design Patterns & Deep Dives
+
+I document architectural decisions and trade-offs through open-ended case studies
+and system design explorations:
+
+| Topic | Key Concept | Outcome / Insight |
+|-------|-------------|-------------------|
+| [**High-Scale Event Processing**](./system-design-patterns/event-processing.md) | Async pipelines, backpressure, exactly-once semantics | Handling 2k+ events/sec with zero data loss |
+| [**Resilient External Integrations**](./system-design-patterns/integration-resilience.md) | Circuit breakers, retries, dead-letter queues | Achieving 99.9% uptime against volatile 3rd party APIs |
+| [**Multi-Tenant Compliance**](./system-design-patterns/compliance-architecture.md) | Data isolation, audit trails, regulatory constraints | Designing secure financial-grade systems from scratch |
+
+
+** Connect
+
+- **LinkedIn:** [patriciavob](https://linkedin.com/in/patriciavob)
+- **Email:** patriciavillela@proton.me
